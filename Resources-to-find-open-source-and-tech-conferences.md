@@ -1,6 +1,6 @@
 This page contains list of resources to find the open source conferences.
 
-1. [Code and Talk - Website](https://twitter.com/CallbackWomen)
+1. [Code and Talk - Website](https://codeandtalk.com/)
 
 - Contains all the information required for the open source conferences including CFP dates, conference dates, countries, CoCs, diversity tickets, past editions of conferences, conferences' twitter feed etc.
 - Can't get a list of conferences based on technologies. Have to manually open the conference link to check the topics.
